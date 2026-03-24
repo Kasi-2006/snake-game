@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-pink: #ff00ff;
+  --color-neon-blue: #00ffff;
+  --color-neon-purple: #bc13fe;
+  --color-neon-green: #39ff14;
+  --font-display: "Orbitron", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white antialiased;
+    font-family: var(--font-display);
+  }
+}
+
+@layer components {
+  .neon-border {
+    @apply border border-neon-blue shadow-[0_0_15px_rgba(0,255,255,0.5)];
+  }
+  .neon-text-pink {
+    @apply text-neon-pink drop-shadow-[0_0_5px_rgba(255,0,255,0.8)];
+  }
+  .neon-text-blue {
+    @apply text-neon-blue drop-shadow-[0_0_5px_rgba(0,255,255,0.8)];
+  }
+  .neon-button {
+    @apply px-4 py-2 rounded-full border border-neon-purple text-neon-purple hover:bg-neon-purple hover:text-black transition-all duration-300 shadow-[0_0_10px_rgba(188,19,254,0.3)];
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
